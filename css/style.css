@@ -159,9 +159,10 @@ body {
 }
 
 /* ================= */
-.service{
+.service {
     background-color: var(--color-surface);
 }
+
 .service-card {
     background-color: rgba(255, 255, 255, 0.06);
     -webkit-backdrop-filter: blur(12px);
@@ -191,10 +192,32 @@ body {
         color: var(--color-primary);
     }
 }
+
 /* =================== */
-.project{
+.project {
     background-color: var(--color-background);
 }
+
+.project-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+    margin-top: 3rem;
+}
+
+.project-grid-side {
+    display: grid;
+    gap: 1.5rem;
+}
+
+.project-grid .poject-card {
+    min-height: 0;
+    margin: 0;
+    overflow: hidden;
+}
+
+
+
 .poject-card {
     perspective: 1000px;
     background-color: var(--color-background);
@@ -230,4 +253,86 @@ body {
 .poject-card:focus-within .project-text {
     opacity: 1;
     transform: rotateY(0);
+}
+
+/* ========== */
+.about {
+    background-color: var(--color-surface);
+}
+
+.about-img {
+    /* animation: name duration timing-function delay iteration-count direction fill-mode; */
+    animation: about-ani 1s ease infinite alternate-reverse;
+}
+
+.tool {
+    transition: all ease .3s;
+    display: inline-block;
+}
+
+.tool:hover {
+    background-color: var(--color-primary-hover);
+    color: white;
+    transform: translateY(-3px);
+}
+
+/* ======== */
+.contact-icon {
+    transition: all .3s ease;
+}
+
+.contact-icons:hover {
+    .contact-icon {
+        background-color: var(--color-primary);
+
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ============= */
+@media (min-width: 768px) {
+    .project-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        height: clamp(28rem, 55vw, 36rem);
+    }
+
+    .project-grid-side {
+        grid-template-rows: repeat(2, minmax(0, 1fr));
+        height: 100%;
+        min-height: 0;
+    }
+
+    .project-grid-feature>.poject-card,
+    .project-grid-side>.poject-card {
+        height: 100%;
+    }
+
+    .project-grid .project-img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+}
+
+@keyframes about-ani {
+    from {
+        transform: translateY(0px);
+    }
+
+    to {
+        transform: translateY(-10px);
+    }
+
 }
