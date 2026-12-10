@@ -16,8 +16,7 @@
 </head>
 
 <body>
-    <section id="hero" class="header">
-        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <nav class="navbar navbar-expand-lg position-sticky top-0 nav-bg" style="z-index: 100;">
             <div class="container">
                 <a class="navbar-brand heading-font primary-color" href="#">USman</a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
@@ -28,19 +27,19 @@
                 <div class="collapse navbar-collapse" id="navbarSupportedContent">
                     <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
                         <li class="nav-item">
-                            <a class="nav-link menu-link " aria-current="page" href="#">Home</a>
+                            <a class="nav-link menu-link " aria-current="page" href="#hero">Home</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link menu-link" href="#">About</a>
+                            <a class="nav-link menu-link" href="#About">About</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link menu-link" href="#">Projects</a>
+                            <a class="nav-link menu-link" href="#projects">Projects</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link menu-link" href="#">Services</a>
+                            <a class="nav-link menu-link" href="#Services">Services</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link menu-link" href="#">Contact</a>
+                            <a class="nav-link menu-link" href="#Contact">Contact</a>
                         </li>
                     </ul>
 
@@ -56,6 +55,8 @@
                 </div>
             </div>
         </nav>
+    <section id="hero" class="header">
+        
         <section class="Hero mt-5">
             <div class="container p-5">
                 <div class="row align-items-stretch justify-content-center g-5">
@@ -92,9 +93,12 @@
                         </div>
                     </div>
                     <div class="col-md-6 d-flex align-items-center">
-                        <div class="h-img rounded-3  " >
+                        <div class="h-img rounded-3 position-relative ">
                             <img src="./assests/WhatsApp Image 2026-12-05 at 4.24.58 PM.jpeg"
                                 class="img-fluid hero-image" alt="">
+                            <a href=""
+                                class="primary-button text-decoration-none p-2 px-3 rounded-pill btn-prime flotating-btn">About
+                                me </a>
                         </div>
                     </div>
                 </div>
@@ -251,18 +255,18 @@
                                 redesign, or just a second pair of eyes — let's talk.</p>
                         </div>
                         <div class="d-flex align-items-center gap-2 contact-icons mb-3 ">
-                            <span class="surface-background p-1 px-2 rounded-3 d-inline-flex contact-icon"><i
-                                    class="ri-mail-fill fs-5"></i></span>
+                            <span class="surface-background p-1 px-2 rounded-3 d-inline-flex contact-icon"><a href="" class="text-decoration-none text-white"><i
+                                        class="ri-mail-fill fs-5"></i></span></a>
                             <span class="muted-text">usmanmustafadev.pk@gmail.com</span>
                         </div>
                         <div class="d-flex align-items-center gap-2 contact-icons mb-3">
-                            <span class="surface-background p-1 px-2 rounded-3 d-inline-flex contact-icon"><i
-                                    class="ri-linkedin-fill fs-5"></i></span>
+                            <span class="surface-background p-1 px-2 rounded-3 d-inline-flex contact-icon"><a href="" class="text-decoration-none text-white"><i
+                                    class="ri-linkedin-fill fs-5"></i></span></a>
                             <span class="muted-text">usmanmustafadev.pk@gmail.com</span>
                         </div>
                         <div class="d-flex align-items-center gap-2 contact-icons ">
-                            <span class="surface-background p-1 px-2 rounded-3 d-inline-flex contact-icon"><i
-                                    class="ri-github-fill fs-5"></i></span>
+                            <span class="surface-background p-1 px-2 rounded-3 d-inline-flex contact-icon"><a href="" class="text-decoration-none text-white"><i
+                                    class="ri-github-fill fs-5"></i></span></a>
                             <span class="muted-text">github.com/umumumum19326-bit</span>
                         </div>
 
@@ -310,13 +314,21 @@
         </div>
 
     </section>
+    <section id="footer" class="footer">
+          <div class="container p-5">
+            
+
+          </div>
+
+
+    </section>
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script src="./js/theme.js"></script>
     <script src="./js/bootstrap.bundle.min.js"></script>
     <script src="./js/script.js"></script>
     <script>
-  AOS.init();
-</script>
+        AOS.init();
+    </script>
 </body>
 
 </html>

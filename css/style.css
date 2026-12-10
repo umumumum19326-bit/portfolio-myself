@@ -18,6 +18,12 @@
     --color-muted: #4b5563;
     --color-border: #e5e7eb;
 }
+html{
+    scroll-behavior: smooth;
+}
+.active{
+    background-color: red;
+}
 
 body {
     background-color: var(--color-background);
@@ -74,6 +80,37 @@ body {
     font-family: var(--font-body);
 }
 
+.theme-toggle-btn {
+    width: 40px;
+    height: 40px;
+    background-color: var(--color-surface);
+    color: var(--color-text);
+    border: 1px solid var(--color-border);
+    font-size: 1.125rem;
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease, transform 0.2s ease;
+}
+
+.theme-toggle-btn:hover,
+.theme-toggle-btn:focus-visible {
+    color: var(--color-primary);
+    border-color: var(--color-primary);
+    transform: translateY(-1px);
+}
+/* ============ */
+.nav-bg{
+    background: rgba(26, 26, 26, 0.72);
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.12);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+[data-bs-theme="light"] .nav-bg {
+    background: rgba(255, 255, 255, 0.72);
+    border-bottom-color: rgba(15, 23, 42, 0.1);
+    box-shadow: 0 4px 24px rgba(15, 23, 42, 0.08);
+}
+
 /* ================= */
 .header {
     /* min-height: 100vh;
@@ -86,7 +123,7 @@ body {
 
 .h-img {
     border: 1px solid var(--color-primary);
-    
+
     overflow: hidden;
 
 }
@@ -150,22 +187,15 @@ body {
     transform: translateX(5px);
 }
 
-.theme-toggle-btn {
-    width: 40px;
-    height: 40px;
-    background-color: var(--color-surface);
-    color: var(--color-text);
-    border: 1px solid var(--color-border);
-    font-size: 1.125rem;
-    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease, transform 0.2s ease;
+.flotating-btn {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    animation: about-ani 1s ease infinite alternate-reverse;
 }
 
-.theme-toggle-btn:hover,
-.theme-toggle-btn:focus-visible {
-    color: var(--color-primary);
-    border-color: var(--color-primary);
-    transform: translateY(-1px);
-}
+
+
 
 /* ================= */
 .service {
